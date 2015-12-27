@@ -2,8 +2,8 @@
 
 You can see :
 
-* [Introduction](wiki/Introduction)
-* [Basic Usage](wiki/Basic-Usage)
-* [Advance Usage](wiki/Advance-Usage)
-* [Animation Guide](wiki/Animation-Guide)
-* [Changelog](wiki/Changelog)
+* [Introduction](Introduction)
+* [Basic Usage](Basic-Usage)
+* [Advance Usage](Advance-Usage)
+* [Animation Guide](Animation-Guide)
+* [Changelog](Changelog)

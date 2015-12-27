@@ -1,2 +1,2 @@
-* [English](wiki)
-* [中文](wiki/主页)
+* [English]()
+* [中文](主页)
